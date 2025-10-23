@@ -108,6 +108,7 @@ graphs = ["matplotlib"]
 "mock-vasp" = "aiida_vasp.commands.mock_vasp:mock_vasp"
 "dryrun-vasp" = "aiida_vasp.commands.dryrun_vasp:cmd_dryrun_vasp"
 "mock-vasp-loose" = "aiida_vasp.commands.mock_vasp:mock_vasp_loose"
+"run-vasp" = "aiida_vasp.commands.run_vasp:run_vasp"
 
 [tool.flit.module]
 name = "aiida_vasp"
